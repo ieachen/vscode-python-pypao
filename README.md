@@ -96,6 +96,17 @@ This always starts from the workspace root (does not look for `__init__.py` file
 - Implemented in pure TypeScript (no bash commands needed)
 - Location: `pyPao.deletePycache`
 
+### Cell separator lines
+
+In Python files, a horizontal line is drawn above every `# %%` or `#%%` line, to visually split a long file into sections. A title after the marker is allowed:
+
+```python
+# %% Load data
+```
+
+- Always on, no command needed
+- Purely visual: the file itself is not modified
+
 ## Requirements
 
 - The [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python)

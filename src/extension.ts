@@ -1,10 +1,14 @@
 import * as vscode from 'vscode';
 import * as path from 'path';
 import * as fs from 'fs';
+import { registerCellSeparators } from './cellSeparators';
 
 const TERMINAL_PREFIX = 'IPython';
 
 export function activate(context: vscode.ExtensionContext) {
+  // Horizontal line above "# %%" / "#%%" lines
+  registerCellSeparators(context);
+
   // Command 1: Run file with python
   context.subscriptions.push(
     vscode.commands.registerCommand(
